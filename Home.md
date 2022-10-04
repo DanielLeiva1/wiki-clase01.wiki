@@ -14,7 +14,7 @@ Los puntos claves de la iniciativa MDD fueron identificados en [Booch 04b] de la
 
 La *figura 1-3* muestra la parte del proceso de desarrollo de software en donde la intervención humana es reemplazada por herramientas automáticas. Los modelos pasan de ser entidades contemplativas (es decir, artefactos que son interpretadas por los diseñadores y programadores) para convertirse en entidades productivas a partir de las cuales se deriva la implementación en forma automática.
 
-![Figura 1-3. Desarrollo de software dirigido por modelos](Figura_1.png "Desarrollo de software dirigido por modelos")
+![Figura 1-3. Desarrollo de software dirigido por modelos](https://github.com/DanielLeiva1/wiki-clase01/blob/35ad537bdb3162d3e2ae23ee47e149697ec1156c/Figura_1.png "Desarrollo de software dirigido por modelos")
 *Figura 1-3. Desarrollo de software dirigido por modelos*
 
 Lo que sigue es un breve resumen de la naturaleza y la razón de cada uno de estos elementos clave.
@@ -43,7 +43,7 @@ MDD identifica distintos tipos de modelos:
 
 * y finalmente modelos que representan el código fuente en sí mismo, identificados como IMs (Implementation Model).
 
-![Figura 1-4. Ciclo de vida del desarrollo de software dirigido por modelos](Figura_1_4.png "Ciclo de vida del desarrollo de software dirigido por modelos" )
+![Figura 1-4. Ciclo de vida del desarrollo de software dirigido por modelos](https://github.com/DanielLeiva1/wiki-clase01/blob/35ad537bdb3162d3e2ae23ee47e149697ec1156c/Figura_1_4.png "Ciclo de vida del desarrollo de software dirigido por modelos" )
 *Figura 1-4. Ciclo de vida del desarrollo de software dirigido por modelos*
   
 En el proceso de desarrollo de software tradicional, las transformaciones de modelo a modelo, o de modelo a código son hechas mayormente con intervención humana. Muchas herramientas pueden generar código a partir de modelos, pero generalmente no van más allá de la generación de algún esqueleto de código que luego se debe completar manualmente.
@@ -51,7 +51,7 @@ En el proceso de desarrollo de software tradicional, las transformaciones de mod
 En contraste, las transformaciones MDD son siempre ejecutadas por herramientas, como se muestra en la figura 1-5. Muchas herramientas pueden transformar un PSM a código; no hay nada nuevo en eso. Dado que un PSM es un modelo muy cercano al código, esta transformación no es demasiado compleja. Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemplo, de un PIM a PSMs) sean automatizadas.
 
 
-![Figura 1-5. Los tres pasos principales en el proceso de desarrollo MDD.](Figura_1_5.png "Los tres pasos principales en el proceso de desarrollo MDD.")
+![Figura 1-5. Los tres pasos principales en el proceso de desarrollo MDD.](https://github.com/DanielLeiva1/wiki-clase01/blob/35ad537bdb3162d3e2ae23ee47e149697ec1156c/Figura_1_5.png "Los tres pasos principales en el proceso de desarrollo MDD.")
 *Figura 1-5. Los tres pasos principales en el proceso de desarrollo MDD.*
 ## 1.3.2 Orígenes de MDD
 
